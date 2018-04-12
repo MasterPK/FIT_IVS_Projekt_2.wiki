@@ -1,0 +1,1 @@
+Matematická knihovna obsahuje základní funkce +,-,*,/
